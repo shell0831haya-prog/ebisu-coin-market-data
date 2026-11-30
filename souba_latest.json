@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 17:47",
+ "updated": "2026-11-30 09:05",
  "tanaka_published": "2026-11-27 17:00",
  "tanaka": {
   "published": "2026-11-27 17:00",
@@ -16,8 +16,8 @@
   "silver_1oz": {
    "name": "ウィーン銀貨 1オンス",
    "sell": 9400,
-   "buy_lo": 7000,
-   "buy_hi": 7500,
+   "buy_lo": 7100,
+   "buy_hi": 7600,
    "buy_url": "https://www.ebisu-coin.com/?mode=f35",
    "sell_url": "https://www.ebisu-coin.com/?pid=189729958"
   },
