@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 17:49",
+ "updated": "2026-12-07 09:08",
  "tanaka_published": "",
  "tanaka": {
   "published": "",
@@ -17,7 +17,7 @@
    "name": "ウィーン銀貨 1オンス",
    "sell": 9900,
    "buy_lo": 7500,
-   "buy_hi": 8000,
+   "buy_hi": 8100,
    "buy_url": "https://www.ebisu-coin.com/?mode=f35",
    "sell_url": "https://www.ebisu-coin.com/?pid=189729958"
   },
