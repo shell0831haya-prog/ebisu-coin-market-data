@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19 09:05",
+ "updated": "2026-12-19 17:48",
  "tanaka_published": "",
  "tanaka": {
   "published": "",
   "gold": {
-   "retail_g": 21202.0,
-   "buy_g": 20653.0
+   "retail_g": 21224.0,
+   "buy_g": 20675.0
   },
   "silver": {
-   "retail_g": 260.15,
-   "buy_g": 227.15
+   "retail_g": 262.35,
+   "buy_g": 229.35
   }
  },
  "items": {
