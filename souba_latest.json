@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 17:45",
+ "updated": "2027-01-02 09:05",
  "tanaka_published": "",
  "tanaka": {
   "published": "",
@@ -15,15 +15,15 @@
  "items": {
   "silver_1oz": {
    "name": "ウィーン銀貨 1オンス",
-   "sell": 9860,
-   "buy_lo": 6800,
-   "buy_hi": 7300,
+   "sell": 10150,
+   "buy_lo": 7000,
+   "buy_hi": 7500,
    "buy_url": "https://www.ebisu-coin.com/?mode=f35",
    "sell_url": "https://www.ebisu-coin.com/?pid=189729958"
   },
   "gold_1oz": {
    "name": "ウィーン金貨 1オンス",
-   "sell": 700600,
+   "sell": 708200,
    "buy_lo": 612100,
    "buy_hi": 616100,
    "buy_url": "https://www.ebisu-coin.com/?mode=f35",
@@ -31,7 +31,7 @@
   },
   "gold_1_10": {
    "name": "ウィーン金貨 1/10オンス",
-   "sell": 76400,
+   "sell": 77100,
    "buy_lo": 60700,
    "buy_hi": 62700,
    "buy_url": "https://www.ebisu-coin.com/?mode=f35",
